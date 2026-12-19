@@ -1,0 +1,23 @@
+{
+  "name": "sammy-extension",
+  "version": "0.1.0",
+  "description": "Portable companion for Sammy: pairing wizard, body-bridge client, diagnostics, and manifest updater.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "sammy-extension": "bin/sammy-extension.mjs"
+  },
+  "scripts": {
+    "setup": "node bin/sammy-extension.mjs setup",
+    "doctor": "node bin/sammy-extension.mjs doctor",
+    "test": "node --test tests/extension.test.mjs",
+    "manifest": "node scripts/make-manifest.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/2-TOUCH/sammy-extension.git"
+  }
+}

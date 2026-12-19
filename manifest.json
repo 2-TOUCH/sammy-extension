@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "channel": "stable",
+  "version": "0.1.0",
+  "publishedAt": "2026-12-19T22:39:52.147Z",
+  "notes": "",
+  "files": [
+    {
+      "path": "bin/sammy-extension.mjs",
+      "url": "bin/sammy-extension.mjs",
+      "sha256": "c2025aefe1d3a6a454c60956691c7d85ac9149965f4d15c1d711fe28b16acd05",
+      "size": 280
+    },
+    {
+      "path": "package.json",
+      "url": "package.json",
+      "sha256": "259472473a20e141589b4af4e8a97b352c51c5c20dbab75c32a5004546808e88",
+      "size": 646
+    },
+    {
+      "path": "sammy-extension.cmd",
+      "url": "sammy-extension.cmd",
+      "sha256": "587bb8e475c17cff63b03baabd663247eead16163fadad2b4e32de82b6aeca46",
+      "size": 70
+    },
+    {
+      "path": "sammy-extension.sh",
+      "url": "sammy-extension.sh",
+      "sha256": "478beec0db2f7ad055094a56d9c64758c73ff53c872b625a5c7a6065a66b9da2",
+      "size": 75
+    },
+    {
+      "path": "src/body.mjs",
+      "url": "src/body.mjs",
+      "sha256": "605383fb479a6c8cfe82acbdaf360d8500bb4e0e4472b4fee8a36f9907e1f378",
+      "size": 4226
+    },
+    {
+      "path": "src/cli.mjs",
+      "url": "src/cli.mjs",
+      "sha256": "9084ed189d4c676cab7f66cbf72a8a65ecf2c264b10342b1e65c6ae0b88caff5",
+      "size": 4448
+    },
+    {
+      "path": "src/config.mjs",
+      "url": "src/config.mjs",
+      "sha256": "108c611001ca50c3d7859c1300f33411e6172d68eeec00fc774f65fbfde069bf",
+      "size": 3329
+    },
+    {
+      "path": "src/doctor.mjs",
+      "url": "src/doctor.mjs",
+      "sha256": "c683537fc39829dc96e83549078afbb2b0a5a7824b7e74bae187263f07a5d2a5",
+      "size": 2690
+    },
+    {
+      "path": "src/updater.mjs",
+      "url": "src/updater.mjs",
+      "sha256": "3b5ddf61e8633cdd2d1a54c4b387a86d58b6bec1ad868910de2b6c87e9b53252",
+      "size": 8196
+    },
+    {
+      "path": "src/wizard.mjs",
+      "url": "src/wizard.mjs",
+      "sha256": "ba6e34fedd1b52c2e73dd7a62588d37b431c7805ba1fabc26b831188a1736221",
+      "size": 5115
+    }
+  ]
+}

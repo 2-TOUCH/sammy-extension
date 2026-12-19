@@ -1,0 +1,16 @@
+# Local pairing config, tokens, caches, and update staging
+.sammy-extension/
+data/
+downloads/
+*.local.json
+*.token
+.env
+.env.*
+*.log
+*.tmp
+*.bak
+*.bak-*
+node_modules/
+__pycache__/
+.DS_Store
+Thumbs.db
